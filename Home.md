@@ -41,4 +41,4 @@ Prebuilts can be a great option at the right price and don't usually require hun
 * Megekko - Drops
 
 ## If you live in Australia:
-* [PC Part Picker](https://au.pcpartpicker.com/products/videocard/#c=436,446,425,447,427,448,424,499,497,494,508,506,492,507,505,493,445,444,511,509,501,495,496,498&sort=price&page=1) - usually AMD equivalents of cards are cheaper
+* [PC Part Picker](https://au.pcpartpicker.com/products/video-card/#c=436,446,425,447,427,448,424,499,497,494,508,506,492,507,505,493,445,444,511,509,501,495,496,498&sort=price&page=1) - usually AMD equivalents of cards are cheaper
