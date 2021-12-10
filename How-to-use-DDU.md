@@ -12,5 +12,5 @@ DDU (Display Driver Uninstaller) - it uninstalls all graphics related drivers fr
 3. Launch DDU - go to options and check all the box's
 4. Click "Clean and restart (Highly reccomended)"
 5. Wait for DDU to finish and it will boot back into windows
-6. Reinstall your graphics drivers for [AMD](https://www.amd.com/en/support) or for [Nvidia](https://www.nvidia.com/en-gb/geforce/geforce-experience/)
+6. Reinstall your graphics drivers for [AMD](https://www.amd.com/en/support), for [Nvidia](https://www.nvidia.com/en-gb/geforce/geforce-experience/) or for [Intel](https://www.intel.com/content/www/us/en/support/detect.html)
 7. Restart your PC one more time and then you're finished
