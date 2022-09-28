@@ -1,5 +1,6 @@
 # What is DDU
 DDU (Display Driver Uninstaller) - it uninstalls all graphics related drivers from your PC that wouldn't have been uninstalled if done through control panel.
+
 ![](https://www.wagnardsoft.com/forums/download/file.php?avatar=2_1472223969.png)
 # When to use DDU
 * When moving from an AMD to Nvidia or from Nvidia to AMD graphics card or when moving generation of graphics card - this will help with avoiding GPU driver issues
