@@ -8,7 +8,7 @@ DDU (Display Driver Uninstaller) - it uninstalls all graphics related drivers fr
 * To revert to an older driver version
 
 # How to use DDU
-1. Download DDU [here](https://www.wagnardsoft.com/forums/viewtopic.php?t=4224)
+1. Download DDU [here](https://www.guru3d.com/download/display-driver-uninstaller-download)
 2. Boot windows into safe mode, if you don't know how to do it [here's a guide](https://support.microsoft.com/en-us/windows/start-your-pc-in-safe-mode-in-windows-92c27cff-db89-8644-1ce4-b3e5e56fe234)
 3. Launch DDU - Select device type as GPU
 4. Go to options and check all the box's
